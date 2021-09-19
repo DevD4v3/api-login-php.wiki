@@ -2,10 +2,14 @@
 | Verb             | Path                 | Action                                        | Role     |
 |------------------|----------------------|-----------------------------------------------|----------|
 | GET              | /api/v1/user         | Get the user's own information                | user     |
+| PUT              | /api/v1/user         | Update the user's own information             | user     |
+| DELETE           | /api/v1/user         | Delete the user's own information             | user     |
 | POST             | /api/v1/login        | Send credentials for authentication           | user     |
 | POST             | /api/v1/users        | Create a new user account                     | user     |
 | GET              | /api/v1/users        | Get a list of all registered users            | admin    |
 | GET              | /api/v1/users/{name} | Get the information of a user by name         | admin    |
+| PUT              | /api/v1/users/{name} | Update a specific user's information by name  | admin    |
+| DELETE           | /api/v1/users/{name} | Delete a specific user by name                | admin    |
 
 ## Sign up
 To **create a user account** you should use this start line:
