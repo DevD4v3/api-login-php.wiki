@@ -46,14 +46,14 @@ After **sign up**, you may want to **login** in later, so you should use this st
 POST - /api/v1/login
 ```
 And you must also add this **body** in the HTTP request:
-```
+```json
 {
     "username": "example",
     "password": "1234"
 }
 ```
 The server should give a response like this:
-```
+```json
 {
     "status": 200,
     "data": {
